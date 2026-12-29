@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798540904546,
+  "timestamp": 1798542216867,
   "index": "/klarschiff-app/index.html",
   "assetGroups": [
     {
@@ -73,7 +73,7 @@
         "/klarschiff-app/media/figtree-latin-wght-normal-SOXVSX3R.woff2",
         "/klarschiff-app/media/gabarito-latin-ext-wght-normal-SAOIMOXC.woff2",
         "/klarschiff-app/media/gabarito-latin-wght-normal-F4W2TDM7.woff2",
-        "/klarschiff-app/styles-NLTLJE6G.css",
+        "/klarschiff-app/styles-DXBAV5ED.css",
         "/klarschiff-app/worker-VKZHB7HI.js"
       ],
       "patterns": []
@@ -135,7 +135,7 @@
     "/klarschiff-app/icon-180.png": "31cd1ec7fc15c51d59f64a576df939056f593e86",
     "/klarschiff-app/icon-192.png": "2eb97d6f127ef1ad8e60ecdbd3a910f598102430",
     "/klarschiff-app/icon-512.png": "919f41ba5f0f2748ec2047d6a3bd8b61aa1b288c",
-    "/klarschiff-app/index.html": "9e2669248c7863340a94858022ce390daf3d21c7",
+    "/klarschiff-app/index.html": "77eaed3624d76b2c990fbfe008466efcf28fe650",
     "/klarschiff-app/logo.svg": "f14d2cf71fa0033f2ebc0921269583a2e39acbc1",
     "/klarschiff-app/main-OAA6J2Y4.js": "fc0b408a4ee85a69c3b8cc6bc9f804586924bf30",
     "/klarschiff-app/manifest.webmanifest": "9120fc7a2b8a6cb3dc5e7290f52dd3b78923b448",
@@ -143,7 +143,7 @@
     "/klarschiff-app/media/figtree-latin-wght-normal-SOXVSX3R.woff2": "57fd1acf8d9651d9c38c0d4af7b78bc399be0652",
     "/klarschiff-app/media/gabarito-latin-ext-wght-normal-SAOIMOXC.woff2": "4f585670bcdbe65984c1fdcf20ee1a983cc14b70",
     "/klarschiff-app/media/gabarito-latin-wght-normal-F4W2TDM7.woff2": "5b35317b552387d6096a4b526e7eb470044053b6",
-    "/klarschiff-app/styles-NLTLJE6G.css": "191a9d4322319ea862d8ff55ebe82ef678b9e948",
+    "/klarschiff-app/styles-DXBAV5ED.css": "6570706d3675556884f5fb6f0ce73fab84dd2fe9",
     "/klarschiff-app/worker-VKZHB7HI.js": "2626c207fd63ab7c575a960440654e581a37adb5"
   },
   "navigationUrls": [
